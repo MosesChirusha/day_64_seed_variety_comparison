@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 64 seed variety comparison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>
+            Seed variety comparison
+            <span>agriculture</span>
+        </h1>
+        <div class="sub">
+            compare yield, cost & maturity – choose the best seed for your farm
+        </div>
+
+        <!-- add new seed -->
+        <div class="add-panel">
+            <div class="form-row">
+                <div class="field">
+                    <label>variety name</label>
+                    <input type="text" id="seedName" placeholder="e.g. Maize H614">
+                </div>
+                <div class="field">
+                    <label>yield (kg/ha)</label>
+                    <input type="number" id="yield" step="0.1" min="0" placeholder="4500">
+                </div>
+                <div class="field">
+                    <label>cost ($/bag)</label>
+                    <input type="number" id="cost" step="0.1" min="0" placeholder="25">
+                </div>
+                <div class="field">
+                    <label>days to harvest</label>
+                    <input type="number" id="days" step="1" min="0" placeholder="120">
+                </div>
+                <button class="btn" id="addBtn">add variety</button>
+            </div>
+        </div>
+
+        <!-- seed table -->
+        <div id="seedsContainer">
+            <!-- dynamic -->
+        </div>
+
+        <!-- insights panel -->
+        <div id="insightsPanel" class="insights"></div>
+
+        <div style="display: flex; gap: 1rem; justify-content: center; margin: 1rem 0;">
+            <button class="btn outline small" id="resetBtn">↻ reset to samples</button>
+        </div>
+
+        <div class="footer-note">
+            day 64 of #90DaysChallenge — find the perfect seed for your land
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
